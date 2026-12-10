@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Investigate viable pathways from present civilizational conditions toward the forms of coexistence envisioned by the developing theory grounded in Universal Agency and Oneness.
+Investigate viable pathways from present civilizational conditions toward the forms of coexistence envisioned by the developing theory grounded in Universal Agency and Shared Existence.
 
 The transition is one of the project's two complementary central research objectives, alongside development of the theory of coexistence itself. It is not an assumed consequence of adopting an ethical framework. Research on feasible transitions should also inform the theory of the destination. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
 
