@@ -2,14 +2,15 @@
 
 ## Purpose
 
-Investigate viable pathways from present civilizational conditions toward the forms of coexistence envisioned by the developing theory grounded in Universal Agency and Shared Existence.
+Investigate viable pathways from present civilizational conditions toward the forms of coexistence envisioned by the developing theory grounded in Universal Agency, Shared Existence, and Universal Empathy.
 
 The transition is one of the project's two complementary central research objectives, alongside development of the theory of coexistence itself. It is not an assumed consequence of adopting an ethical framework. Research on feasible transitions should also inform the theory of the destination. See the [project mission](https://github.com/UniversalAgencyProject/foundations/blob/main/MISSION.md).
 
 ## Proposed research areas
 
 - Institutional and legal mechanisms that protect agency and constrain domination.
-- Voluntary development of empathy, understanding, and cooperative motivations.
+- Voluntary development of Universal Empathy: perspective understanding, genuine concern, and cooperative motivations, without compulsory emotions or unowed service.
+- Stability of coexistence as an attractor: examine whether freely motivated care, institutional safeguards, and material conditions reinforce agency-respecting behavior without continuous external enforcement.
 - Material and technological conditions that expand compatible agency.
 - Incentives, coordination, conflict resolution, and safeguards against concentration of power.
 - Transition dynamics, stability, failure modes, and reversibility.
